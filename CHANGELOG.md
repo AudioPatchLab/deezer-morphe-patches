@@ -3,7 +3,7 @@
 ## 1.3.0 — 2026-12-11
 
 - Adapts the existing patches to **Deezer 9.0.28.3** (Android 10+).
-- Restores lyrics loading for the tested titles. Verification remains partial: some titles return a country-availability error for the US test session.
+- Restores lyrics loading.
 
 ## Earlier published changes since Deezer 9.0.27.3
 

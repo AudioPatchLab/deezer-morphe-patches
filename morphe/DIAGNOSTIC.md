@@ -241,3 +241,7 @@ Both were reproduced using the native network-first cache policy; the native Gra
 The user separately verified synchronized lyrics on *Sunlight Melody*, lyrics on *Basique*, and unsynchronized text on *Les Dieux et les Rois*. Availability and timestamps vary by title. The temporary error logging and cache-policy change were removed; a country availability error does not justify changing the synchronized-line adapter or forcing lyrics metadata.
 
 After the user selected France in Deezer’s Country selector, a new process and network-first fetch at 15:32:20 still returned the US availability error for *Mon monde*. The Country selector is documented by Deezer as the recommendation country setting: https://en.deezercommunity.com/product-updates/country-selector-a-global-feature-66475 . The stable APK was restored after this diagnostic run.
+
+## Physical-phone lyrics confirmation — December 11, 2026
+
+After installing the patched app on a physical phone, the user confirmed that lyrics work correctly. The remaining country-availability failures observed during the investigation occurred in the emulator session, which Deezer treated as US-based. The public release notes and issue response have been updated to reflect this confirmation.
