@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.3.1 — 2026-12-16
+
+- Adapts the existing patches to **Deezer 9.0.29.2** (Android 9+, original XAPK archive).
+- Restores the now-playing indicator for playable uploaded MP3s in playlists.
+- Restores the native shuffle and repeat controls in the music player.
+- Adds a separate **Fix crossfade** patch for invalid CPU frequency reports.
+
 ## 1.3.0 — 2026-12-11
 
 - Adapts the existing patches to **Deezer 9.0.28.3** (Android 10+).
