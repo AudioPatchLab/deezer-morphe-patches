@@ -1,6 +1,6 @@
 {
   "version": "1.3.1",
-  "download_url": "https://github.com/AudioPatchLab/deezer-morphe-patches/releases/download/untagged-d52b8844ddde7683d157/deezer-local-1.3.1.mpp",
+  "download_url": "https://github.com/AudioPatchLab/deezer-morphe-patches/releases/download/v1.3.1/deezer-local-1.3.1.mpp",
   "created_at": "2026-12-16T17:42:59",
   "description": "Deezer 9.0.29.2 compatibility (Android 9+, XAPK), uploaded-track playback indicators, shuffle/repeat controls, and a separate Fix crossfade patch.",
   "page_url": "https://github.com/AudioPatchLab/deezer-morphe-patches/releases/tag/v1.3.1"
