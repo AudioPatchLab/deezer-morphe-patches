@@ -53,7 +53,7 @@ Previous investigations and test details are in [`morphe/DIAGNOSTIC.md`](morphe/
 
 ## Development
 
-Bundle **1.3.1** targets **Deezer 9.0.29.2**, Android 9+ (version code 9002902), supplied as an original XAPK archive. Validation uses ARM64. Bundle **1.3.0** is for Deezer 9.0.28.3. Earlier app versions require their corresponding older bundles. See the [changelog](CHANGELOG.md).
+Bundle **1.4.0** targets **Deezer 9.0.29.2**, Android 9+ (version code 9002902), supplied as an original XAPK archive. Validation uses ARM64. Bundle **1.3.0** is for Deezer 9.0.28.3. Earlier app versions require their corresponding older bundles. See the [changelog](CHANGELOG.md).
 
 Sources are in [`morphe/src/`](morphe/src/), with the bundle version in [`morphe/VERSION`](morphe/VERSION). The build uses a JDK, the Kotlin compiler supplied by Gradle, the Android SDK, and a [Morphe Desktop](https://github.com/MorpheApp/morphe-desktop) JAR. Check [`morphe/build-bundle.sh`](morphe/build-bundle.sh) for compiler, SDK, and Patcher requirements, and the [metadata workflow](.github/workflows/sync-community-patches.yml) for the pinned Desktop release. Use compatible tool versions rather than assuming the latest releases will work.
 
